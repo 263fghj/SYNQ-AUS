@@ -1,0 +1,6 @@
+{
+  "name": "Synq Workspace",
+  "description": "Cross-network real-time collaborative workspace with WebSocket relay sync, mobile-safe QR camera scanning, encrypted text/code/file sharing, and host-adjustable 5 to 10 device room limits.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
